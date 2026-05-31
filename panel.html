@@ -1,0 +1,132 @@
+<!-- panel.html -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Panel - FastBite RD</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial;
+}
+
+body{
+background:#0d1117;
+color:white;
+}
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:25px 80px;
+}
+
+nav h2{
+color:white;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+gap:40px;
+}
+
+nav ul li a{
+text-decoration:none;
+color:white;
+font-weight:bold;
+transition:.3s;
+}
+
+nav ul li a:hover{
+color:#00c46a;
+}
+
+.hero{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:50px 80px;
+height:80vh;
+}
+
+.texto{
+max-width:500px;
+}
+
+.texto h1{
+font-size:70px;
+color:#00c46a;
+margin-bottom:20px;
+}
+
+.texto p{
+font-size:45px;
+font-weight:bold;
+line-height:1.4;
+margin-bottom:30px;
+}
+
+.texto button{
+padding:15px 35px;
+border:none;
+background:#00c46a;
+color:white;
+border-radius:10px;
+font-size:18px;
+cursor:pointer;
+}
+
+.imagen img{
+width:500px;
+filter:drop-shadow(0 0 20px rgba(0,0,0,.5));
+}
+
+</style>
+</head>
+<body>
+
+<nav>
+
+<h2>FastBite</h2>
+
+<ul>
+<li><a href="#">Home</a></li>
+<li><a href="#">About</a></li>
+<li><a href="#">Services</a></li>
+<li><a href="#">Menu</a></li>
+<li><a href="#">Contact</a></li>
+</ul>
+
+</nav>
+
+<section class="hero">
+
+<div class="texto">
+
+<h1>Tasty food</h1>
+
+<p>
+Try the best food of the week.
+</p>
+
+<button>View Menu</button>
+
+</div>
+
+<div class="imagen">
+
+<img src="https://pngimg.com/d/salad_PNG53.png">
+
+</div>
+
+</section>
+
+</body>
+</html>

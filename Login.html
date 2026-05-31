@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" type="image/png" href="assets/img/Somos Burger.webp">
+
+<!--========== BOX ICONS ==========-->
+<link href='https://cdn.jsdelivr.net/npm/boxicons@2.0.5/css/boxicons.min.css' rel='stylesheet'>
+
+<!--========== CSS PRINCIPAL ==========-->
+<link rel="stylesheet" href="assets/css/styles.css">
+
+<title>Login - Somos Burger</title>
+
+<style>
+
+/* ===== BODY ===== */
+
+body{
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+
+    /* MISMO ESTILO DEL INDEX */
+    background: linear-gradient(
+        135deg,
+        #0f172a,
+        #111827,
+        #1e293b
+    );
+
+    min-height: 100vh;
+
+    overflow: hidden;
+}
+
+/* Fondo decorativo */
+body::before{
+    content: "";
+
+    position: absolute;
+
+    width: 500px;
+    height: 500px;
+
+    background: rgba(255, 102, 0, 0.15);
+
+    border-radius: 50%;
+
+    top: -150px;
+    left: -150px;
+
+    filter: blur(80px);
+}
+
+body::after{
+    content: "";
+
+    position: absolute;
+
+    width: 500px;
+    height: 500px;
+
+    background: rgba(0, 196, 106, 0.15);
+
+    border-radius: 50%;
+
+    bottom: -150px;
+    right: -150px;
+
+    filter: blur(80px);
+}
+
+/* ===== LOGIN ===== */
+
+.login{
+    position: relative;
+
+    z-index: 1;
+
+    height: 100vh;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+}
+
+/* Caja login */
+.login-box{
+    width: 380px;
+
+    background: rgba(255,255,255,0.08);
+
+    backdrop-filter: blur(10px);
+
+    border: 1px solid rgba(255,255,255,0.1);
+
+    padding: 40px;
+
+    border-radius: 25px;
+
+    box-shadow: 0 8px 30px rgba(0,0,0,.3);
+
+    text-align: center;
+
+    color: white;
+}
+
+/* Logo */
+.login-logo{
+    font-size: 2.5rem;
+
+    color: #ff6600;
+
+    margin-bottom: 10px;
+}
+
+/* Texto */
+.login-subtitle{
+    color: #ddd;
+
+    margin-bottom: 30px;
+}
+
+/* Inputs */
+.login-input{
+    width: 100%;
+
+    padding: 15px;
+
+    margin-bottom: 20px;
+
+    border: none;
+
+    border-radius: 12px;
+
+    outline: none;
+
+    background: rgba(255,255,255,0.12);
+
+    color: white;
+
+    font-size: 1rem;
+}
+
+/* Placeholder */
+.login-input::placeholder{
+    color: #ccc;
+}
+
+/* Focus */
+.login-input:focus{
+    border: 1px solid #ff6600;
+}
+
+/* Botón */
+.login-button{
+    width: 100%;
+
+    padding: 15px;
+
+    border: none;
+
+    border-radius: 12px;
+
+    background: #ff6600;
+
+    color: white;
+
+    font-size: 1rem;
+
+    cursor: pointer;
+
+    transition: .3s;
+}
+
+/* Hover botón */
+.login-button:hover{
+    transform: scale(1.03);
+
+    background: #ff8533;
+}
+
+/* Error */
+#error{
+    margin-top: 15px;
+
+    color: #ff4d4d;
+
+    font-size: .9rem;
+}
+
+/* Volver */
+.back-home{
+    display: inline-block;
+
+    margin-top: 20px;
+
+    color: #ff6600;
+
+    text-decoration: none;
+
+    font-weight: bold;
+
+    transition: .3s;
+}
+
+.back-home:hover{
+    color: #ffa366;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!--========== LOGIN ==========-->
+
+<section class="login">
+
+    <div class="login-box">
+
+        <h1 class="login-logo">
+            Somos Burger
+        </h1>
+
+        <p class="login-subtitle">
+            Inicia sesión para continuar
+        </p>
+
+        <input 
+            type="text" 
+            id="usuario" 
+            class="login-input"
+            placeholder="Usuario"
+        >
+
+        <input 
+            type="password" 
+            id="clave"
+            class="login-input"
+            placeholder="Contraseña"
+        >
+
+        <button class="login-button" onclick="login()">
+            Entrar
+        </button>
+
+        <p id="error"></p>
+
+        <a href="index.html" class="back-home">
+            ← Volver al inicio
+        </a>
+
+    </div>
+
+</section>
+
+<script>
+
+function login(){
+
+    let usuario = document.getElementById("usuario").value;
+
+    let clave = document.getElementById("clave").value;
+
+    if(usuario === "gerente" && clave === "0000"){
+
+        window.location.href = "gerente.html";
+
+    }
+
+    else if(usuario === "operador" && clave === "5678"){
+
+        window.location.href = "operador.html";
+
+    }
+
+    else{
+
+        document.getElementById("error").innerText = "Datos incorrectos";
+
+    }
+
+}
+
+</script>
+
+</body>
+</html>

@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="assets/img/Somos Burger.webp">
+
+    <!--========== BOX ICONS ==========-->
+    <link href='https://cdn.jsdelivr.net/npm/boxicons@2.0.5/css/boxicons.min.css' rel='stylesheet'>
+
+    <!--========== CSS ==========-->
+    <link rel="stylesheet" href="assets/css/styles.css">
+
+    <title>Somos Burger</title>
+
+<style>
+
+/* ===== MENUS NORMALES ===== */
+.nav__list .nav__item a{
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.nav__list .nav__item a:hover{
+    color: white;
+    background: transparent;
+}
+
+.nav__list .nav__item a:visited{
+    color: white;
+}
+
+.nav__list .nav__item a:active{
+    color: white;
+}
+
+/* ===== MENU DESPLEGABLE ===== */
+.dropdown{
+    position: relative;
+}
+
+/* Caja del menú */
+.dropdown-menu{
+    display: none;
+    position: absolute;
+
+    /* IMPORTANTE */
+    top: 100%;
+    left: 0;
+
+    background: white;
+    min-width: 180px;
+
+    border-radius: 10px;
+
+    box-shadow: 0 4px 10px rgba(0,0,0,.2);
+
+    z-index: 9999;
+
+    padding: 0;
+    margin: 0;
+
+    list-style: none;
+
+    overflow: hidden;
+}
+
+/* Mostrar menú SIN QUE SE QUITE */
+.dropdown:hover .dropdown-menu{
+    display: block;
+}
+
+/* Opciones */
+.dropdown-menu li{
+    width: 100%;
+}
+
+/* Links */
+.dropdown-menu li a{
+    display: block;
+
+    padding: 12px 15px;
+
+    text-decoration: none;
+
+    color: black !important;
+
+    background: white;
+
+    transition: 0.3s;
+}
+
+/* Evitar color azul */
+.dropdown-menu li a:visited{
+    color: black !important;
+}
+
+.dropdown-menu li a:active{
+    color: black !important;
+}
+
+/* Hover */
+.dropdown-menu li a:hover{
+    background: #f2f2f2;
+    color: #ff6600 !important;
+}
+
+</style>
+
+</head>
+
+<body class="dark-theme">
+
+    <!--========== SCROLL TOP ==========-->
+    <a href="#" class="scrolltop" id="scroll-top">
+        <i class='bx bx-chevron-up scrolltop__icon'></i>
+    </a>
+
+    <!--========== HEADER ==========-->
+    <header class="l-header" id="header">
+        <nav class="nav bd-container">
+
+            <a href="#" class="nav__logo">Somos Burger</a>
+
+            <div class="nav__menu" id="nav-menu">
+
+                <ul class="nav__list">
+
+                    <li class="nav__item">
+                        <a href="#home" class="nav__link active-link">Inicio</a>
+                    </li>
+
+                    <li class="nav__item">
+                        <a href="#about" class="nav__link">Nosotros</a>
+                    </li>
+
+                    <li class="nav__item">
+                        <a href="#services" class="nav__link">Servicios</a>
+                    </li>
+
+                    <li class="nav__item">
+                        <a href="Hola.html" class="nav__link">Menú</a>
+                    </li>
+
+                    <li class="nav__item">
+                        <a href="#contact" class="nav__link">Contáctanos</a>
+                    </li>
+
+                    <!--========== MENU DESPLEGABLE ==========-->
+                    <li class="nav__item dropdown">
+
+                        <a href="#" class="nav__link">
+                            Usuarios ▼
+                        </a>
+
+                        <ul class="dropdown-menu">
+
+                            <li>
+                                <a href="Login.html">Gerente</a>
+                            </li>
+
+                            <li>
+                                <a href="Login.html">Operador</a>
+                            </li>
+                        </ul>
+
+                    <li>
+                        <i class='bx bx-moon change-theme' id="theme-button"></i>
+                    </li>
+
+                </ul>
+
+            </div>
+
+            <div class="nav__toggle" id="nav-toggle">
+                <i class='bx bx-menu'></i>
+            </div>
+
+        </nav>
+    </header>
+
+    <main class="l-main">
+
+        <!--========== HOME ==========-->
+        <section class="home" id="home">
+
+            <div class="home__container bd-container bd-grid">
+
+                <div class="home__data">
+
+                    <h1 class="home__title">
+                        Somos Burger
+                    </h1>
+
+                    <h2 class="home__subtitle">
+                        Prueba la mejor comida rápida.
+                    </h2>
+
+                </div>
+
+                <img src="assets/img/home.png" alt="" class="home__img">
+
+            </div>
+
+        </section>
+
+        <!--========== ABOUT ==========-->
+        <section class="about section bd-container" id="about">
+
+            <div class="about__container bd-grid">
+
+                <div class="about__data">
+
+                    <span class="section-subtitle about__initial">
+                        Sobre nosotros
+                    </span>
+
+                    <h2 class="section-title about__initial">
+                        Cocinamos la mejor <br> comida deliciosa
+                    </h2>
+
+                    <p class="about__description">
+                        Cocinamos la mejor comida de toda la ciudad,
+                        con excelente atención al cliente,
+                        los mejores platos y al mejor precio.
+                        ¡Visítanos!
+                    </p>
+
+                </div>
+
+                <img src="assets/img/L.webp" alt="" class="about__img">
+
+            </div>
+
+        </section>
+
+        <!--========== SERVICES ==========-->
+        <section class="services section bd-container" id="services">
+
+            <span class="section-subtitle">
+                Lo que ofrecemos
+            </span>
+
+            <h2 class="section-title">
+                Nuestros increíbles servicios
+            </h2>
+
+            <div class="services__container bd-grid">
+
+                <div class="services__content">
+
+                    <h3 class="services__title">
+                        Comida excelente
+                    </h3>
+
+                    <p class="services__description">
+                        Ofrecemos a nuestros clientes servicios de excelente calidad.
+                    </p>
+
+                </div>
+
+                <div class="services__content">
+
+                    <h3 class="services__title">
+                        Comida rápida
+                    </h3>
+
+                    <p class="services__description">
+                        La mejor y más deliciosa comida de la ciudad.
+                    </p>
+
+                </div>
+
+                <div class="services__content">
+
+                    <h3 class="services__title">
+                        Entrega a domicilio
+                    </h3>
+
+                    <p class="services__description">
+                        Servicio rápido y seguro para todos nuestros clientes.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+<!--========== CONTACTO ==========-->
+<section class="contact section bd-container" id="contact">
+
+    <span class="section-subtitle">
+        Contacto
+    </span>
+
+    <h2 class="section-title">
+        Comunícate con nosotros
+    </h2>
+
+    <div class="contact__info bd-container bd-grid">
+
+        <!-- TELÉFONO -->
+        <div class="contact__card">
+
+            <h3>Teléfono</h3>
+
+            <p>
+                +1 (809) 957-3975
+            </p>
+
+        </div>
+
+        <!-- CORREO -->
+        <div class="contact__card">
+
+            <h3>Correo</h3>
+
+            <p>
+                SomosBurger@gmail.com
+            </p>
+
+        </div>
+
+        <!-- HORARIO -->
+        <div class="contact__card">
+
+            <h3>Horario</h3>
+
+            <p>
+                Lunes a Domingo <br>
+                9:00 AM - 11:00 PM
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+    <!--========== FOOTER ==========-->
+    <footer class="footer section bd-container">
+
+        <div class="footer__container bd-grid">
+
+            <div class="footer__content">
+
+                <a href="#" class="footer__logo">
+                    Somos Burger
+                </a>
+
+                <span class="footer__description">
+                    Restaurante
+                </span>
+
+            </div>
+
+        </div>
+
+        <p class="footer__copy">
+            &#169; 2026 Somos Burger. Todos los derechos reservados
+        </p>
+
+    </footer>
+
+    <!--========== SCROLL REVEAL ==========-->
+    <script src="https://unpkg.com/scrollreveal"></script>
+
+    <!--========== MAIN JS ==========-->
+    <script src="assets/js/main.js"></script>
+
+</body>
+</html>
